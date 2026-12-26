@@ -1,24 +1,28 @@
-<img src="assets/banner.png" alt="ПЕХ ЭЛИТА, клан в Squad" width="100%">
+<img src="assets/banner.png" alt="ПЕХ ЭЛИТА, тактический клан в Squad" width="100%">
 
-Мы играем в Squad и делаем то, чего нам самим не хватало в игре. Пользоваться может любой, вступать в клан не нужно.
+**ПЕХ ЭЛИТА [PE]** это международный клан в Squad. Мы играем на победу: сначала придумываем план, потом идём в бой. В нашем Discord уже больше 600 человек.
 
-### Squad Planner
+Любишь, когда отряд действует вместе, а не бегает кто куда? Тебе к нам.
 
-Планировщик тактик. Ставишь отряды и технику на карту, рисуешь маршруты, смотришь, кто когда доедет, и обсуждаешь план вместе с остальными. Работает на компьютере и телефоне, вход не обязателен.
+### Как вступить
 
-[Открыть планер](https://elitehub.ru) или [почитать, что он умеет](https://github.com/Infantry-Elite-Developers/squad-planner#readme)
+Зайди в Discord и напиши, что хочешь в клан. Дальше подскажем.
+
+<a href="https://discord.gg/QENMqZx5W9"><img alt="Зайти в Discord клана" src="https://img.shields.io/discord/1470006100035371144?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2"></a>
+<a href="https://twitch.tv/skatmaysquad"><img alt="Стрим skatmaysquad на Twitch" src="https://img.shields.io/twitch/status/skatmaysquad?style=for-the-badge&logo=twitch&color=161b22&logoColor=E2E8F0"></a>
+
+Хочешь сначала посмотреть, как мы играем? Загляни на стрим к Skatmay.
+
+### Планер, в котором мы готовим бои
+
+Расставляешь отряды и технику на карте, рисуешь маршруты и сразу видишь, кто когда доедет. План можно обсудить с отрядом прямо на сайте.
+
+Мы сделали его для себя и открыли для всех. [Попробуй на своей карте](https://elitehub.ru) или [посмотри, что он умеет](https://github.com/Infantry-Elite-Developers/squad-planner#readme).
 
 <a href="https://elitehub.ru"><img src="https://raw.githubusercontent.com/Infantry-Elite-Developers/squad-planner/main/.github/assets/plan-pc.jpg" alt="План на карте: два отряда с маршрутами и временем в пути" width="100%"></a>
 
-### Сайт клана
+### Что дальше
 
-Справочник по Squad: техника, броня и пробитие, оружие, фракции. Пока в работе, откроем, когда будет готов.
-
-### Где нас найти
-
-<a href="https://discord.gg/sqMyPJzgAD"><img alt="Discord клана" src="https://img.shields.io/discord/1470006100035371144?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2"></a>
-<a href="https://twitch.tv/skatmaysquad"><img alt="Стрим skatmaysquad на Twitch" src="https://img.shields.io/twitch/status/skatmaysquad?style=for-the-badge&logo=twitch&color=161b22&logoColor=E2E8F0"></a>
-
-Нашёл ошибку в планере или есть идея? Напиши в Discord или [создай issue](https://github.com/Infantry-Elite-Developers/squad-planner/issues).
+Делаем сайт клана со справочником по Squad: чем пробить любую машину, сколько урона у оружия, что есть у каждой фракции. Новости будут в Discord.
 
 <sub>Squad и всё игровое содержимое принадлежат Offworld Industries. Мы фанатский проект и с Offworld не связаны.</sub>
