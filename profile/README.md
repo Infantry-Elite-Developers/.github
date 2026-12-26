@@ -6,9 +6,9 @@
 
 ### Как вступить
 
-Зайди в Discord и напиши, что хочешь в клан. Дальше подскажем.
+Просто зайди к нам в Discord.
 
-<a href="https://discord.gg/QENMqZx5W9"><img alt="Зайти в Discord клана" src="https://img.shields.io/discord/1470006100035371144?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2"></a>
+<a href="https://discord.gg/588qahcAdz"><img alt="Зайти в Discord клана" src="https://img.shields.io/discord/1470006100035371144?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2"></a>
 <a href="https://twitch.tv/skatmaysquad"><img alt="Стрим skatmaysquad на Twitch" src="https://img.shields.io/twitch/status/skatmaysquad?style=for-the-badge&logo=twitch&color=161b22&logoColor=E2E8F0"></a>
 
 Хочешь сначала посмотреть, как мы играем? Загляни на стрим к Skatmay.
